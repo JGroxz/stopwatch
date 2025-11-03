@@ -4,7 +4,7 @@ build-backend = "uv_build"
 
 [project]
 name = "stopwatch"
-version = "0.0.1-dev"
+version = "0.1.0-dev"
 description = "A context manager for timing Python code"
 authors = [
     {name = "Yevhen Bondarenko", email = "zekbond@gmail.com"},
